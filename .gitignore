@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+*.log
+
+# Spark / Scala / Java
+target/
+*.class
+*.jar
+.bsp/
+.metals/
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Data & Output
+data/*.csv
+!data/grid_zones.csv
+!data/intersections.csv
+!data/roads.csv
+data/*.json
+data/*.parquet
+!data/.gitkeep
+data/feature_table/**/*.parquet
+data/feature_table/**/.*
+data/feature_table/**/_SUCCESS
+data/feature_table/**/_spark_metadata/
+data/recommended_routes/**/*.parquet
+data/recommended_routes/**/.*
+data/recommended_routes/**/_SUCCESS
+data/recommended_routes/**/_spark_metadata/
+data/train/
+data/test/
+infra/checkpoints/**/offsets/
+infra/checkpoints/**/commits/
+infra/checkpoints/**/metadata*
+infra/checkpoints/**/sources/
+infra/checkpoints/**/state/
+infra/checkpoints/**/.*
+
+# MLlib Models (reproducible via python services/streaming/train_evaluate.py)
+models/*/data/
+models/*/metadata/
+!models/**/README.md
+!models/README.md
+!models/.gitkeep
+
+# Docker
+.docker/
+
+# Documentation Safeguard: NEVER ignore any Markdown documentation
+!*.md
+!**/*.md
+
