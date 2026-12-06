@@ -1,8 +1,9 @@
 <div align="center">
 
-# 🏙️ URBANIX
-### Enterprise-Grade Smart City IoT Traffic & Environmental Risk Forecasting Platform
-**Distributed Telemetry Ingestion • Watermarked Stream Processing • MLlib Risk Forecasting • Pregel SSSP Graph Routing • Geospatial Decision Dashboard**
+# 🏙️ ChronoPulse (Urbanix)
+### Congestion-Aware Urban Traffic Forecasting & Weighted Pregel Routing
+**CodeAlpha Major Project — Data Science & Data Engineering • Submitted by Vecha Laxmi Swaraj Babu**  
+**Repository:** [Swarajbabu/Urban-Traffic-Forecasting-Weighted-Pregel-Routing](https://github.com/Swarajbabu/Urban-Traffic-Forecasting-Weighted-Pregel-Routing) • **Project Report:** [PDF](Urbanix_CodeAlpha_Major_Project_Report.pdf) | [DOCX](Urbanix_CodeAlpha_Major_Project_Report.docx)
 
 ---
 
@@ -253,8 +254,12 @@ Follow this runbook to reproduce the end-to-end Urbanix pipeline on any standard
 - **Docker & Docker Compose:** Docker Desktop running with Compose v2+
 - **Scala & sbt:** Scala `2.12.18` and sbt `1.9.x`
 
-### 1. Provision Distributed Cluster Infrastructure
+### 1. Clone & Provision Distributed Cluster Infrastructure
 ```powershell
+# Clone the repository
+git clone https://github.com/Swarajbabu/Urban-Traffic-Forecasting-Weighted-Pregel-Routing.git
+cd Urban-Traffic-Forecasting-Weighted-Pregel-Routing
+
 # Navigate to infrastructure configuration
 cd infra
 
@@ -389,6 +394,8 @@ urbanix/
 │       ├── stream_inference.py       # Live micro-batch streaming inference runner
 │       └── tests/                    # 44 automated streaming, ML, and inference tests
 ├── FULL_SYSTEM_TEST.md               # Day 11 Non-Destructive Full-System Runbook
+├── Urbanix_CodeAlpha_Major_Project_Report.docx # Editable CodeAlpha Major Project Report
+├── Urbanix_CodeAlpha_Major_Project_Report.pdf  # 30-Page CodeAlpha Major Project Report (PDF)
 └── README.md                         # Root System Documentation & Master Guide
 ```
 
@@ -419,6 +426,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for complete ter
 
 <div align="center">
 <hr>
-<b>Urbanix Project Team</b> • Smart City IoT Traffic & Environmental Risk Forecasting Platform<br>
-<i>Engineered with Apache Kafka, Apache Spark, Scala GraphX, and FastAPI</i>
+<b>Vecha Laxmi Swaraj Babu</b> • CodeAlpha Major Project — Data Science & Data Engineering<br>
+<i>ChronoPulse (Urbanix): Engineered with Apache Kafka, Apache Spark, Scala GraphX, and FastAPI</i><br>
+<a href="https://github.com/Swarajbabu/Urban-Traffic-Forecasting-Weighted-Pregel-Routing">https://github.com/Swarajbabu/Urban-Traffic-Forecasting-Weighted-Pregel-Routing</a>
 </div>
